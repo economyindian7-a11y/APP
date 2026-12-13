@@ -1,0 +1,5 @@
+#!/bin/sh
+APP_HOME=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if command -v gradle >/dev/null 2>&1; then exec gradle -p "$APP_HOME" "$@"; fi
+echo 'Install Gradle 8.10.2 or open in Android Studio.' >&2
+exit 1
